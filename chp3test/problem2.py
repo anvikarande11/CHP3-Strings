@@ -1,0 +1,5 @@
+name=input("Enter your name")
+a= (f"Dear {name}")
+print(a)
+b=("You are selected")
+print(b)
